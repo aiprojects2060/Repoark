@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aiprojects2060/Repoark/releases/latest"><b>Download Repoark for Windows</b></a>
+  <a href="https://github.com/aiprojects2060/Repoark/releases/latest"><b>Download Repoark for Windows</b></a> · <a href="https://repoark-website.vercel.app"><b>Website</b></a>
 </p>
 
 ---
