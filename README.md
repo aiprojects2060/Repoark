@@ -42,6 +42,15 @@ Connect your AI coding apps to Repoark: **iMcode**, Claude Code, Claude desktop,
 
 An Owner chooses for each tool: ask each time, allow, or off. A commit to the default branch, a merge, a deleted branch, a commit with a possible secret and each copy to GitHub always wait for a person, who approves with a touch of the security key.
 
+**Add Repoark to Claude:**
+
+1. In Claude, open **Customize** › **Plugins** › **Add** › **Add marketplace** and type `aiprojects2060/repoark-plugin`.
+2. Press **Install** next to Repoark.
+3. Start Repoark, then press **Connect** in Claude. Repoark opens in your browser.
+4. Choose what Claude can do and press **Authorise**.
+
+The [plugin](https://github.com/aiprojects2060/repoark-plugin) holds settings and skills only, with no program and no key. Each person makes their own connection to their own Repoark. Connect needs Repoark 1.1.0 or later.
+
 ### Devices
 - **Every computer on the network** uses Repoark in the browser, or with the desktop app in client mode through a sealed post-quantum tunnel.
 - **Android phones** use Repoark on the network, or keep a synced copy.
@@ -63,7 +72,7 @@ All methods are post-quantum at NIST Level 5, the highest level. Repoark uses no
 
 ## Download and start
 
-1. Download `Repoark-Portable-1.0.0.exe` from the [latest release](https://github.com/aiprojects2060/Repoark/releases/latest).
+1. Download `Repoark-Portable-1.1.0.exe` from the [latest release](https://github.com/aiprojects2060/Repoark/releases/latest).
 2. Start the file and choose a folder. An external drive works too.
 3. The file unpacks and checks each file, then starts Repoark in your browser.
 4. Add your security key, or choose "Start without a key, add it later".
@@ -82,7 +91,7 @@ The portable version writes nothing to Windows. The app settings, the window dat
 Each release lists the SHA-256 of the file. In PowerShell:
 
 ```powershell
-Get-FileHash .\Repoark-Portable-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\Repoark-Portable-1.1.0.exe -Algorithm SHA256
 ```
 
 The result must be the same as the value in the release notes.
